@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phantom-private-browser"
+version = "1.0.0"
+description = "Local-only private search browser. No telemetry, no cloud. Unified URL/search bar."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = [
+    "PyQt6>=6.4.0",
+    "PyQt6-WebEngine>=6.4.0",
+]
+
+[project.optional-dependencies]
+svg = ["PyQt6-Svg>=6.4.0"]
+
+[project.scripts]
+phantom-browser = "local_browser:main"
+
+[project.urls]
+Repository = "https://github.com/yourusername/private-search-browser"
+
+[tool.setuptools]
+py-modules = ["local_browser"]
